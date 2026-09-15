@@ -4,8 +4,6 @@ Bem-vindo(a) à Wiki de documentação do sistema. Este espaço centraliza todas
 
 ---
 
-## Links Rápidos
-
 Navegue pela documentação principal do projeto:
 
 * [Requisitos Funcionais e Não Funcionais](./requisitos)
