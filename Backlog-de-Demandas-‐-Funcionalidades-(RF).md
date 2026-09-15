@@ -1,5 +1,3 @@
-# Backlog de Demandas - Funcionalidades (RF)
-
 ### [RF-01] Autenticação e Perfis de Acesso
 * **Descrição:** Implementar sistema de login e definição de perfis (Administrador, Engenharia/Obras, Financeiro, Visualizador/Leitor)[cite: 1].
 * **Tarefas:**
