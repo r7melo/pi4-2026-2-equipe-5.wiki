@@ -1,5 +1,3 @@
-# Requisitos do Sistema
-
 ## Requisitos Funcionais (RF)
 
 | ID | Requisito |
