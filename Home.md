@@ -1,5 +1,3 @@
-# Portal do Sistema de Gestão - ZL Engenharia
-
 Bem-vindo(a) à Wiki de documentação do sistema. Este espaço centraliza todas as informações técnicas, de negócio e de arquitetura do software de gestão de obras e instalações fotovoltaicas.
 
 ---
