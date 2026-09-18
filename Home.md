@@ -5,6 +5,7 @@ Bem-vindo(a) à Wiki de documentação do sistema. Este espaço centraliza todas
 Navegue pela documentação principal do projeto:
 
 * [Requisitos Funcionais e Não Funcionais](https://github.com/r7melo/pi4-2026-2-equipe-5/wiki/Requisitos-Funcionais-e-N%C3%A3o-Funcionais)
+* [Casos de Uso](https://github.com/r7melo/pi4-2026-2-equipe-5/wiki/Casos-de-Uso)
 * [Arquitetura e Banco de Dados](./arquitetura)
 * [Protótipos e UI/UX](./prototipos)
 * [Cronograma e Entregas](./cronograma)
